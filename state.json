@@ -1,0 +1,201 @@
+{
+  "cookies": [
+    {
+      "name": "_fbp",
+      "value": "fb.1.1794677179926.64673881919873233",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1802453186,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.376216042.1794677180",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1794763580,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1794677240,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.83536110.1794677180",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1829237181.084032,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fr",
+      "value": "0oxFx7N4kEQGGXUn0..Bq-Jm6...1.0.Bq-Jm6.AWdIeLvQ459QW0pquH1hWU1uA1s",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1802453180.540801,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1794678080.749171,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ember_simple_auth-session",
+      "value": "%7B%22authenticated%22%3A%7B%22authenticator%22%3A%22authenticator%3Adevise%22%2C%22user_id%22%3A156144%2C%22token%22%3A%22KYHNisquVQ1h6x2kWSjVQ8NF%22%2C%22email%22%3A%22sarthak%40vkcontrol.com%22%2C%22signup%22%3Afalse%7D%7D",
+      "domain": "app.sleekbill.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sb_session",
+      "value": "R0xqeW9wdFZGSHNZdWV1bnFzWEZQN3VIWEVLUktXZy9JbHNKd241bzh3eWlYVDJ5MTFoZE1Ra3JxM1hicDErTytyRXhwMUVWQXNTbFZJYW9rSmtOTUE9PS0tQkVZaWhMTlA1Ukt5dy9rb0JPeUVPUT09--ad92c3aad121b558fa48eb951825cc332fdbd161",
+      "domain": "app.sleekbill.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "CtsBCAUSjQEBDB6PDM-qG35Vp7_oeqBOc4b35XCjH3aXHY8IXruuoHBXDO23glhfUfj3m2N9xdVRqWeDCNZcUL04fOxoDuxiQCq2UkY4qR3ZFjCv2bOukyD5v6p-B8eCjc-5NPKpBM2Oz2VF5eg7c-NHp5lPcgmy3lnigb77zD1ESJn7er2kzRJcI_XqoMfHTM3fx34oBTJFARxY9WqJKBTgxAXXGnrW0r8OIbhFuBkXjWMRqVCfD8aAf1Lx60DdbX5bbLlQx-sxhv-phwqPvNL0kuqpLbi6O0j46CwG",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1810229187.523251,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://sleekbill.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "YSC",
+      "value": "B9oznGF1tgU",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://sleekbill.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "iJH0m_aDV6Q",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1810229187.523465,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://sleekbill.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJJThIEGgAgFA%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1810229187.523506,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://sleekbill.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CPeG2fjqmvnrDBC8sPnA_YeYAxi8sPnA_YeYAw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1810229187.523554,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://sleekbill.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_ga_RX3V460Z8P",
+      "value": "GS2.1.s1794677180$o1$g1$t1794677187$j53$l0$h0",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1829237187.709924,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_J4Q0F64F0H",
+      "value": "GS2.1.s1794677181$o1$g1$t1794677187$j54$l0$h0",
+      "domain": ".sleekbill.in",
+      "path": "/",
+      "expires": 1829237187.721551,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://app.sleekbill.in",
+      "localStorage": [
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1794677179845"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::h",
+          "value": "1794677181432"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.youtube.com",
+      "localStorage": [
+        {
+          "name": "ytidb::LAST_RESULT_ENTRY_KEY",
+          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1797269188937,\"creation\":1794677188937}"
+        },
+        {
+          "name": "yt-icons-last-purged",
+          "value": "1787505989329"
+        }
+      ]
+    }
+  ]
+}
